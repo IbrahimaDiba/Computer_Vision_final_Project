@@ -12,7 +12,6 @@ Code, splits, and experimental results comparing original greyscale, CLAHE-enhan
 - `scripts/`: runnable scripts for data inspection, LUT verification, dataset preparation, baselines, U-Net training, and error analysis.
 - `results/figures/` and `results/tables/`: saved plots and CSV metrics.
 - `dataset_card.md`: dataset sources, LUT findings, and binary mask construction.
-- `proposal/proposal_and_lit_review.md`: research proposal and literature review.
 - `paper/paper.md`: full manuscript.
 
 ## Installation
