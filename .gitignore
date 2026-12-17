@@ -15,6 +15,9 @@ results/preds/
 *.zip
 *.tar.gz
 
+# Local drafts
+paper/
+
 # OS / IDE
 .DS_Store
 .vscode/
